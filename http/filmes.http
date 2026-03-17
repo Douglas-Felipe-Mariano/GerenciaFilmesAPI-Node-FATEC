@@ -1,0 +1,38 @@
+@url = http://localhost:3000/filmes
+
+### 
+GET {{url}}
+
+### 
+GET {{url}}/1
+
+### 
+POST {{url}}
+Content-Type: application/json
+{
+    "titulo": "Inception",
+    "diretor": "Christopher Nolan",
+    "ano": 2010,
+    "assistido": false
+}
+
+### 
+PUT {{url}}/1
+Content-Type: application/json
+
+{
+    "titulo": "Interstellar",
+    "diretor": "Christopher Nolan",
+    "ano": 2014,
+    "assistido": true
+}
+
+### 
+PATCH {{url}}/1
+Content-Type: application/json
+{
+    "assistido": true
+}
+
+### 
+DELETE {{url}}/1
